@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кейсы — TeamRise</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+<!-- HEADER -->
+<header class="header fade-slide">
+  <div class="container">
+    <a href="index.html" class="logo">TeamRise</a>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Главная</a>
+      <a href="services.html" class="nav-link">Услуги</a>
+      <a href="cases.html" class="nav-link active">Кейсы</a>
+      <a href="about.html" class="nav-link">О компании</a>
+      <a href="contacts.html" class="nav-link">Контакты</a>
+    </nav>
+    <button class="burger" id="burgerBtn" aria-label="Открыть меню">☰</button>
+  </div>
+</header>
+
+<!-- PAGE HEADER -->
+<section class="page-header fade-slide" style="padding:100px 0;background:linear-gradient(135deg, var(--panel) 0%, var(--bg) 100%);">
+  <div class="container">
+    <h1 class="section-title" style="color:var(--accent);">Наши кейсы</h1>
+    <p class="hero-desc text-muted" style="max-width:700px;margin:0 auto;text-align:center;">
+      Team Rise создаёт цифровые продукты, которые усиливают бизнес. 
+      Вот реальные результаты для компаний.
+    </p>
+  </div>
+</section>
+
+<!-- БЛОК 1: Кто мы -->
+<section class="section fade-slide">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text reveal-left">
+        <h2 style="color:var(--accent);">Что делает Team Rise</h2>
+        <p style="font-size:18px;line-height:1.7;margin-bottom:24px;">
+          Мы объединяем <strong>разработку, аналитику и автоматизацию</strong>, чтобы компании 
+          быстрее нанимали сотрудников, находили надёжных подрядчиков и повышали эффективность команд.
+        </p>
+        <p style="color:var(--muted);font-size:16px;line-height:1.7;">
+          Берём на себя <strong>весь цикл</strong>: от концепции и дизайна до разработки, 
+          интеграций и результата в цифрах. Каждый кейс — это измеримый рост бизнеса.
+        </p>
+        <div class="mt-40" style="display:flex;flex-wrap:wrap;gap:12px;">
+          <a href="#" class="btn btn-primary ripple">Обсудить кейс</a>
+          <a href="#" class="btn btn-outline ripple">Скачать презентацию</a>
+        </div>
+      </div>
+      <div class="about-img reveal-right">
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=800&auto=format&fit=crop" alt="Команда разработчиков" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- БЛОК 2: Ключевые продукты (кратко) -->
+<section class="section fade-slide" style="background:linear-gradient(135deg, var(--panel) 0%, var(--bg) 100%);">
+  <div class="container">
+    <h2 class="section-title">Наши ключевые продукты</h2>
+    <div class="cards">
+      <div class="card reveal-left">
+        <div style="font-size:36px;margin-bottom:20px;">👥</div>
+        <h3>TeamRise</h3>
+        <p style="color:var(--muted);margin-top:12px;font-size:16px;"><strong>25–35 вакансий/месяц</strong></p>
+        <a href="#project-hr" class="btn btn-primary ripple mt-40">Подробнее</a>
+      </div>
+      <div class="card fade-slide">
+        <div style="font-size:36px;margin-bottom:20px;">🏆</div>
+        <h3>RiseRating</h3>
+        <p style="color:var(--muted);margin-top:12px;font-size:16px;"><strong>в 2–3 раза быстрее</strong></p>
+        <a href="#project-rating" class="btn btn-primary ripple mt-40">Подробнее</a>
+      </div>
+      <div class="card reveal-right">
+        <div style="font-size:36px;margin-bottom:20px;">🎮</div>
+        <h3>RiseStuff</h3>
+        <p style="color:var(--muted);margin-top:12px;font-size:16px;"><strong>60% → 85% KPI</strong></p>
+        <a href="#project-sales" class="btn btn-primary ripple mt-40">Подробнее</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ФИЛЬТРЫ -->
+<div class="container" style="padding:40px 20px;">
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;">
+    <a href="#" class="btn btn-outline ripple" style="font-size:14px;padding:8px 16px;">Все</a>
+    <a href="#project-hr" class="btn btn-outline ripple" style="font-size:14px;padding:8px 16px;">HR</a>
+    <a href="#project-rating" class="btn btn-outline ripple" style="font-size:14px;padding:8px 16px;">Подрядчики</a>
+    <a href="#project-sales" class="btn btn-outline ripple" style="font-size:14px;padding:8px 16px;">Продажи</a>
+  </div>
+</div>
+
+<!-- ДЕТАЛЬНЫЕ КАРТОЧКИ КЕЙСОВ -->
+<section class="section cases fade-slide">
+  <div class="container">
+    <div class="cases-grid" id="project-hr">
+      <!-- TeamRise — HR-платформа (ДЕТАЛЬНО) -->
+      <div class="case-card reveal-left" style="grid-column: 1 / -1;">
+        <div class="case-badge" style="position:absolute;top:20px;right:20px;background:linear-gradient(135deg,var(--accent),var(--accent-2));color:#07101a;padding:12px 20px;border-radius:24px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(76,201,240,0.3);">
+          25–35 вакансий/месяц
+        </div>
+        <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200&auto=format&fit=crop" alt="TeamRise HR dashboard" loading="lazy">
+        <div class="case-card-content" style="padding:40px;">
+          <div style="display:flex;gap:16px;align-items:center;margin-bottom:24px;">
+            <div style="width:64px;height:64px;background:linear-gradient(135deg,var(--accent),var(--accent-2));border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;color:#07101a;">👥</div>
+            <div>
+              <h2 style="margin:0;font-size:32px;font-weight:800;">TeamRise</h2>
+              <p style="margin:8px 0 0;color:var(--accent);font-weight:600;font-size:18px;">HR-платформа для найма на автопилоте</p>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;">
+            <div>
+              <h3 style="color:var(--text);margin-bottom:16px;">Что сделали</h3>
+              <ul style="color:var(--muted);font-size:16px;line-height:1.7;">
+                <li>Автоматизированные воронки найма с ИИ-фильтрацией</li>
+                <li>Единая база кандидатов + скоринг по soft/hard skills</li>
+                <li>Видеоинтервью + прокторинг + тесты</li>
+                <li>Интеграции: HH.ru, SuperJob, Telegram, 1C</li>
+                <li>Аналитика: time-to-hire, cost-per-hire, source effectiveness</li>
+              </ul>
+            </div>
+            <div>
+              <h3 style="color:var(--text);margin-bottom:16px;">Результат</h3>
+              <div style="background:var(--panel);padding:24px;border-radius:16px;border:1px solid rgba(255,255,255,0.06);">
+                <div style="font-size:28px;font-weight:800;color:var(--accent);margin-bottom:8px;">25–35</div>
+                <p style="color:var(--muted);margin:0;font-size:16px;">Вакансий закрывает 1 HR в месяц<br><span style="color:var(--text);font-weight:600;">(вместо 3–7)</span></p>
+              </div>
+              <p style="color:var(--muted);margin-top:20px;font-size:15px;">Для HR-агентств и компаний с массовым наймом</p>
+            </div>
+          </div>
+          <div style="margin-top:32px;display:flex;gap:16px;flex-wrap:wrap;">
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">React + Node.js</span>
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">AI скоринг</span>
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">45 дней</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cases-grid" id="project-rating">
+      <!-- RiseRating — подрядчики (ДЕТАЛЬНО) -->
+      <div class="case-card fade-slide" style="grid-column: 1 / -1;">
+        <div class="case-badge" style="position:absolute;top:20px;right:20px;background:linear-gradient(135deg,#10b981,#059669);color:white;padding:12px 20px;border-radius:24px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(16,185,129,0.3);">
+          2–3 раза быстрее
+        </div>
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&auto=format&fit=crop" alt="RiseRating dashboard" loading="lazy">
+        <div class="case-card-content" style="padding:40px;">
+          <div style="display:flex;gap:16px;align-items:center;margin-bottom:24px;">
+            <div style="width:64px;height:64px;background:linear-gradient(135deg,#10b981,#059669);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;color:white;">🏆</div>
+            <div>
+              <h2 style="margin:0;font-size:32px;font-weight:800;">RiseRating</h2>
+              <p style="margin:8px 0 0;color:var(--accent);font-weight:600;font-size:18px;">Реестр проверенных подрядчиков</p>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;">
+            <div>
+              <h3 style="color:var(--text);margin-bottom:16px;">Что сделали</h3>
+              <ul style="color:var(--muted);font-size:16px;line-height:1.7;">
+                <li>База 50k+ подрядчиков с верификацией</li>
+                <li>Рейтинг по 20+ метрикам (сроки/качество/цена)</li>
+                <li>Система отзывов + проверка подлинности</li>
+                <li>Сравнение исполнителей в 1 клик</li>
+                <li>Автообновление статусов проектов</li>
+              </ul>
+            </div>
+            <div>
+              <h3 style="color:var(--text);margin-bottom:16px;">Результат</h3>
+              <div style="background:var(--panel);padding:24px;border-radius:16px;border:1px solid rgba(255,255,255,0.06);">
+                <div style="font-size:28px;font-weight:800;color:#10b981;margin-bottom:8px;">2–3x</div>
+                <p style="color:var(--muted);margin:0;font-size:16px;">Быстрее поиск подрядчиков<br><span style="color:var(--text);font-weight:600;">без риска провала</span></p>
+              </div>
+              <p style="color:var(--muted);margin-top:20px;font-size:15px;">Для владельцев бизнеса и PM</p>
+            </div>
+          </div>
+          <div style="margin-top:32px;display:flex;gap:16px;flex-wrap:wrap;">
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">Vue.js + Go</span>
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">Elasticsearch</span>
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">60 дней</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cases-grid" id="project-sales">
+      <!-- RiseStuff — геймификация (ДЕТАЛЬНО) -->
+      <div class="case-card reveal-right" style="grid-column: 1 / -1;">
+        <div class="case-badge" style="position:absolute;top:20px;right:20px;background:linear-gradient(135deg,#f59e0b,#d97706);color:white;padding:12px 20px;border-radius:24px;font-size:14px;font-weight:700;box-shadow:0 8px 24px rgba(245,158,11,0.3);">
+          60% → 85% KPI
+        </div>
+        <img src="https://images.unsplash.com/photo-1559757148-5c350d0d3c56?w=1200&auto=format&fit=crop" alt="RiseStuff gamification" loading="lazy">
+        <div class="case-card-content" style="padding:40px;">
+          <div style="display:flex;gap:16px;align-items:center;margin-bottom:24px;">
+            <div style="width:64px;height:64px;background:linear-gradient(135deg,#f59e0b,#d97706);border-radius:16px;display:flex;align-items:center;justify-content:center;font-size:28px;color:white;">🎮</div>
+            <div>
+              <h2 style="margin:0;font-size:32px;font-weight:800;">RiseStuff</h2>
+              <p style="margin:8px 0 0;color:var(--accent);font-weight:600;font-size:18px;">Геймификация отделов продаж</p>
+            </div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;">
+            <div>
+              <h3 style="color:var(--text);margin-bottom:16px;">Что сделали</h3>
+              <ul style="color:var(--muted);font-size:16px;line-height:1.7;">
+                <li>Игровые треки KPI: уровни, баллы, рейтинги</li>
+                <li>Недельные челленджи с наградами</li>
+                <li>Дашборды вклада каждого менеджера</li>
+                <li>Push-уведомления о задачах и достижениях</li>
+                <li>Интеграция с CRM/телефонией</li>
+              </ul>
+            </div>
+            <div>
+              <h3 style="color:var(--text);margin-bottom:16px;">Результат</h3>
+              <div style="background:var(--panel);padding:24px;border-radius:16px;border:1px solid rgba(255,255,255,0.06);">
+                <div style="font-size:28px;font-weight:800;color:#f59e0b;margin-bottom:8px;">60% → 85%</div>
+                <p style="color:var(--muted);margin:0;font-size:16px;">Выполнение KPI за 6–8 недель<br><span style="color:var(--text);font-weight:600;">текучка -50%</span></p>
+              </div>
+              <p style="color:var(--muted);margin-top:20px;font-size:15px;">Отделы продаж и SaaS-компании</p>
+            </div>
+          </div>
+          <div style="margin-top:32px;display:flex;gap:16px;flex-wrap:wrap;">
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">React Native</span>
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">Firebase</span>
+            <span class="btn btn-outline ripple" style="font-size:14px;padding:10px 20px;">38 дней</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="mt-40" style="text-align:center;">
+  <a href="contacts.html" class="btn btn-big btn-primary ripple">Хотите такой же результат?</a>
+</div>
+
+<!-- CTA SECTION -->
+<section class="section cta fade-slide" style="background:var(--panel);">
+  <div class="container">
+    <div style="background:var(--card);padding:60px;border-radius:var(--radius);border:1px solid rgba(255,255,255,0.04);text-align:center;max-width:700px;margin:0 auto;">
+      <h2 style="color:var(--accent);margin-bottom:16px;">Готовы вырасти?</h2>
+      <p style="color:var(--muted);font-size:18px;margin-bottom:40px;">
+        Расскажем, как поднять конверсию, автоматизировать процессы и увеличить продажи.
+      </p>
+      <a href="contacts.html" class="btn btn-big btn-primary ripple">Рассчитать проект</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <div class="logo">TeamRise</div>
+        <p class="text-muted">IT-команда, создающая современные цифровые решения.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Продукты</h4>
+        <a href="#project-hr">TeamRise</a>
+        <a href="#project-rating">RiseRating</a>
+        <a href="#project-sales">RiseStuff</a>
+      </div>
+      <div class="footer-col">
+        <h4>Контакты</h4>
+        <p class="text-muted">teamrise@email.com</p>
+        <p class="text-muted">Telegram: @teamrise</p>
+      </div>
+    </div>
+    <div class="copyright text-muted">© 2025 Team Rise. Все права защищены. by Houmie.</div>
+  </div>
+</footer>
+
+<script src="scripts/app.js"></script>
+<script>
+// Плавный скролл к проектам
+document.querySelectorAll('a[href^="#project-"]').forEach(link => {
+  link.addEventListener('click', e => {
+    e.preventDefault();
+    const targetId = link.getAttribute('href');
+    const target = document.querySelector(targetId);
+    if (target) {
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }
+  });
+});
+</script>
+</body>
+</html>
